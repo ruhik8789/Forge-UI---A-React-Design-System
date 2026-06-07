@@ -14,19 +14,25 @@ function Demo() {
   const { theme, toggleTheme } = useTheme();
 
   return (
-    <main>
-      <h1>Forge UI</h1>
-      <p>Current theme: {theme}</p>
+    <main className="app-shell">
+      <section className="demo-card">
+        <h1 className="demo-title">Forge UI</h1>
+        <p className="demo-description">
+          A React design system built with tokens, themes, reusable components, and accessible interaction patterns.
+        </p>
 
-      <Button onClick={toggleTheme}>Toggle theme</Button>
+        <p className="demo-meta">Current theme: {theme}</p>
 
-      <Button variant="secondary">Secondary</Button>
+        <div className="demo-actions">
+          <Button onClick={toggleTheme}>Toggle theme</Button>
 
-      <Button variant="ghost">Ghost</Button>
+          <Button variant="secondary">Secondary</Button>
 
-      <Button variant="danger" isLoading>
-        Delete
-      </Button>
+          <Button variant="ghost">Ghost</Button>
+
+          <Button variant="danger">Delete</Button>
+        </div>
+      </section>
     </main>
   );
 }
