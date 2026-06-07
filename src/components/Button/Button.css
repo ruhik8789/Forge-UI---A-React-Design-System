@@ -1,0 +1,97 @@
+.forge-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--forge-space-2);
+
+    border: 1px solid transparent;
+    border-radius: var(--forge-radius-md);
+
+    font-family: var(--forge-font-sans);
+    font-weight: 600;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition:
+        background-color var(--forge-transition-fast),
+        border-color var(--forge-transition-fast),
+        color var(--forge-transition-fast),
+        box-shadow var(--forge-transition-fast);
+}
+
+.forge-button:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--forge-color-focus);
+}
+
+.forge-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.forge-button--sm {
+    height: 2rem;
+    padding: 0 var(--forge-space-3);
+    font-size: var(--forge-font-size-sm);
+}
+
+.forge-button--md {
+    height: 2.5rem;
+    padding: 0 var(--forge-space-4);
+    font-size: var(--forge-font-size-sm);
+}
+
+.forge-button--lg {
+    height: 3rem;
+    padding: 0 var(--forge-space-5);
+    font-size: var(--forge-font-size-md);
+}
+
+.forge-button--primary {
+    background: var(--forge-color-primary);
+    color: var(--forge-color-primary-text);
+}
+
+.forge-button--primary:hover:not(:disabled) {
+    background: var(--forge-color-primary-hover);
+}
+
+.forge-button--secondary {
+    background: var(--forge-color-surface);
+    border-color: var(--forge-color-border);
+    color: var(--forge-color-text);
+}
+
+.forge-button--secondary:hover:not(:disabled) {
+    border-color: var(--forge-color-primary);
+}
+
+.forge-button--ghost {
+    background: transparent;
+    color: var(--forge-color-text);
+}
+
+.forge-button--ghost:hover:not(:disabled) {
+    background: rgb(0 0 0 / 0.06);
+}
+
+.forge-button--danger {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+.forge-button__spinner {
+    width: 1em;
+    height: 1em;
+    border: 2px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 999px;
+    animation: forge-button-spin 700ms linear infinite;
+}
+
+@keyframes forge-button-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

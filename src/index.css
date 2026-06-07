@@ -1,0 +1,13 @@
+@import './tokens/tokens.css';
+@import './tokens/themes.css';
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--forge-font-sans);
+  background-color: var(--forge-color-bg);
+  color: var(--forge-color-text);
+}
